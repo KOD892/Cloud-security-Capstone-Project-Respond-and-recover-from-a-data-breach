@@ -58,6 +58,7 @@ Initial analysis was conducted using **Google Cloud Security Command Center** to
 | Compute Instance | Secure boot disabled | VM can boot with unauthorized code |
 | Firewall | Logging disabled | No audit trail of firewall rule activity |
 | IAM | Primitive roles used | Overly permissive Owner/Writer/Reader roles |
+
 ![SCC Scan Results](./images/vulnerabilities%20found.png)
 ![Affected VM Instance](./images/weaknesses%20and%20affected%20resources.png)
 ![Firewall Weaknesses](./images/Firewall%20weaknesses.png)
