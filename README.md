@@ -6,9 +6,9 @@
 
 ## Executive Summary
 
-On 2026-06-23 , Cymbal Retail, a global retail organization operating 170 stores across 28 countries with an extensive online presence, experienced a significant data breach compromising sensitive customer information including credit card data and personal details. This report documents the comprehensive incident response lifecycle conducted to identify, contain, remediate, and verify resolution of security vulnerabilities that enabled unauthorized access.
+On 2026-00-00 , Cymbal Retail, a global retail organization operating 170 stores across 28 countries with an extensive online presence, experienced a significant data breach compromising sensitive customer information including credit card data and personal details. This report documents the comprehensive incident response lifecycle conducted to identify, contain, remediate, and verify resolution of security vulnerabilities that enabled unauthorized access.
 
-The investigation revealed multiple critical security misconfigurations across the Google Cloud environment, including publicly accessible storage buckets, overly permissive firewall rules allowing unrestricted SSH/RDP access, compromised virtual machines with public IP addresses, and disabled security logging mechanisms. Through systematic remediation efforts, all high and medium severity vulnerabilities were successfully addressed, restoring compliance with PCI DSS 3.2.1 requirements and significantly enhancing the organization's security posture.
+The investigation revealed multiple critical security misconfigurations across the Google Cloud environment, including publicly accessible storage buckets, overly permissive firewall rules allowing unrestricted access to SSH/RDP , compromised virtual machines with public IP addresses, and disabled security logging mechanisms. Through systematic remediation efforts, all high and medium severity vulnerabilities were addressed, restoring compliance with PCI DSS 3.2.1 requirements and significantly enhancing the organization's security posture.
 
 ---
 
@@ -16,7 +16,7 @@ The investigation revealed multiple critical security misconfigurations across t
 
 ### 1.1 Incident Background
 
-Cymbal Retail detected unusual system activity during routine security monitoring, leading to the discovery of a massive security breach affecting applications, networks, systems, and data repositories. Attackers successfully gained unauthorized access to sensitive customer information, including credit card data and personally identifiable information (PII).
+Cymbal Retail detected unusual system activity during routine security monitoring, leading to the discovery of a massive security breach affecting applications, networks, systems, and data repositories. Attackers successfully gained unauthorized access to sensitive customer information, including credit card data and personally identifiable information.
 
 ### 1.2 Incident Response Objectives
 
@@ -30,7 +30,7 @@ Cymbal Retail detected unusual system activity during routine security monitorin
 
 ### 1.3 Role and Responsibilities
 
-As a junior cloud security analyst, my responsibilities included supporting the incident response lifecycle, analyzing security findings in Google Cloud Security Command Center, executing remediation procedures, and verifying compliance restoration.
+As a cloud security analyst, my responsibilities included supporting the incident response lifecycle, analyzing security findings in Google Cloud Security Command Center, executing remediation procedures, and verifying compliance restoration.
 
 ---
 
